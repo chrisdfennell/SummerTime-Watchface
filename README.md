@@ -1,4 +1,6 @@
 # Summertime Watch Face
+
+[![Downloads, newest release, stars and license](https://chrisdfennell.github.io/img/badges/repo/SummerTime-Watchface.svg)](https://github.com/chrisdfennell/SummerTime-Watchface/releases)
  
 A premium, golden-hour beach themed **digital watch face** for **Garmin** watches, written in Monkey C for Connect IQ. Originally built for the **Fenix 8 / tactix 8**, it now runs on every Connect IQ 4.0+ round watch (see [Hardware / scaling](#hardware--scaling)).
 
